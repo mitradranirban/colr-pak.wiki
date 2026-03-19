@@ -68,7 +68,7 @@ If Apple’s security policies prevent the binary from running despite the steps
 
 Ensure you have the latest version of Python and Node.js installed.
 
-Clone the repo and follow the instructions in the README](https://github.com/mitradranirban/colr-pak/README.md).
+Clone the repo and follow the instructions in the [README](https://github.com/mitradranirban/colr-pak/README.md).
 
 ## Still having trouble?
 
