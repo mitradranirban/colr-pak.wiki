@@ -1,2 +1,12 @@
-Welcome to the colr-pak wiki!
+# Welcome to the colr-pak wiki!
+---
+## How-Tos
+Coming soon ...
+
+##  Videos Tutorials
+
+Available from [Documentation site](https://fonts.atipra.in/colrpak.html)
+
+## Troubleshooting
+
 [Troubleshooting in MacOS](macOS.md)
