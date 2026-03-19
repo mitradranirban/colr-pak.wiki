@@ -9,4 +9,4 @@ Available from [Documentation site](https://fonts.atipra.in/colrpak.html)
 
 ## Troubleshooting
 
-[Troubleshooting in MacOS](macOS.md)
+[Troubleshooting installation in MacOS](macOS.md)
