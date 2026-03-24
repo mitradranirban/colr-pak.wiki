@@ -6,7 +6,7 @@ This guide shows how to open the Color Palettes panel, add colors, edit them, an
 
 ## Step 1: Open the Color Palettes panel
 
-Open your font in ColrPak. From the **Font** menu, click **Color Palettes** to open the palette management view. ColrPak includes palette management as part of its color font authoring workflow, and the active palette is reflected in preview rendering [file:6].
+Open your font in ColrPak. From the **Font** menu, click **Color Palettes** to open the palette management view. ColrPak includes palette management as part of its color font authoring workflow, and the active palette is reflected in preview rendering.
 
 ![Open Color Palettes from the Font menu](images/image05.png)
 
@@ -30,19 +30,19 @@ For more precise control, use the advanced color picker to define a custom color
 
 ## Step 5: Add more colors
 
-Click **+ Add Color** to insert another color entry into the current palette. Each new entry gets its own index and opacity control, which can be used later in COLRv0 layer mapping or other color-based editing workflows supported by ColrPak [file:6].
+Click **+ Add Color** to insert another color entry into the current palette. Each new entry gets its own index and opacity control, which can be used later in COLRv0 layer mapping or other color-based editing workflows supported by ColrPak.
 
-![Palette with multiple color entries](images/image09.png)
+
 
 ## Step 6: Create additional palettes
 
 Click **Add Palette** to create another palette, such as **Palette 1**. This lets you maintain multiple color sets inside the same font project. You can switch between palettes from the tabs at the top of the panel.
 
-![Multiple palettes in the Color Palettes panel](images/image10.png)
+![Multiple palettes in the Color Palettes panel](images/image09.png)
 
 ## Notes
 
 - Use separate palettes when you want alternate color themes for the same font.
 - Use clear color ordering so palette indexes are easier to manage later.
 - Opacity can be adjusted for each palette entry with the slider shown below the swatch.
-- ColrPak supports multiple palettes as part of its color font editing workflow [file:6].
+- ColrPak supports multiple palettes as part of its color font editing workflow.
