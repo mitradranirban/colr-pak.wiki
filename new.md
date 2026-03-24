@@ -36,5 +36,5 @@ Use the **Font** menu and click **Font Info** to open the metadata panel for the
 After creating the project, you can continue with these tasks:
 
 - Add or edit glyph outlines using the standard Fontra editing tools included in ColrPak  .
-- [Define color palettes](palette.md) from the **Color Palettes** panel in the **Font** menu  .
+- [Define color palettes](palette) from the **Color Palettes** panel in the **Font** menu  .
 
