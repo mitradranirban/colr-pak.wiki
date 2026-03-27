@@ -6,10 +6,11 @@
 3. [How To Add Color V0 Layers in Colr Pak](v0layers)
 4. [How To Create a Color V0 Variable font](v0VF)
 
-##  Videos Tutorials
+##  Tutorial Videos 
 
-Available from [Documentation site](https://fonts.atipra.in/colrpak.html)
+Available from [Vidoe Documentation site](https://fonts.atipra.in/colrpak.html)
 
 ## Troubleshooting
 
-[Troubleshooting installation in MacOS](macOS)
+- [Troubleshooting installation in MacOS](macOS)
+- [Troubleshooting Windows Installation](windows)
