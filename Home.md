@@ -6,6 +6,7 @@
 3. [How To Add Color V0 Layers in Colr Pak](v0layers)
 4. [How To Create a Color V0 Variable font](v0VF)
 5. [How To Use Visual Paint Tool to Create COLR V1 Paints](v1paint)
+6. [Add Named Palettes to Colr V1 Font](named)
 
 ##  Tutorial Videos 
 
