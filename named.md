@@ -1,7 +1,7 @@
 # Add Named Palettes to Colr V1 Font
 [view in YouTube](https://youtu.be/CEhkwhXz8Ek/)
 
-> [! Note] Name can be added to palette in fontra sources only. Colr Pak presently support adding named palette in ufo/designspace
+> [! Note] Name can be added to palette in fontra sources only. Colr Pak presently does not support adding named palette in ufo/designspace
 
 ## Step 1: Open your `.fontra` project
 
@@ -18,10 +18,14 @@ If You do not have any project, [craete one](new).
 ![palette name](images/image51.png)
 
 ## Step 3- Crate the Colorv1 glyphs
-- Create glyphs and [add v1 paint layers](v1paint) to hem
+- Create glyphs 
+- [Add v1 paint layers](v1paint) to them.
 
 ## Step 4 - Export the Color V1 font
 
 
-Go to File -> Export As and select TrueType(`.ttf`) or Webfont(`.woff2`) as required 
--  
+- Go to File -> Export As and select TrueType(`.ttf`) or Webfont(`.woff2`) as required
+-  Type the name of the file and click save
+- The font is exported and ready to use
+
+![Export Font](images/image52.png)
