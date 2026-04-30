@@ -8,6 +8,7 @@
 5. [How To Use Visual Paint Tool to Create COLR V1 Paints](v1paint)
 6. [Add Named Palettes to Colr V1 Font](named)
 7. [How To Create Colr V1 Masterless Variable Font](v1vf)
+8. [How To Create Animated Color Emoji using PaintTransform](emoji)
 
 ##  Tutorial Videos
 
